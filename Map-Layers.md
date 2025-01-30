@@ -21,7 +21,7 @@ To maintain consistency across the project, the following naming conventions mus
 2. **File Naming Pattern:** The naming format for files is:
    
    ```
-   [DESCRIPTION]-[LAYER TYPE]-[REVISION DATE].[file-extension]
+   [DESCRIPTION]-[LAYER TYPE].[file-extension]
    ```
    
    This format makes it easy to identify the purpose of each file.
@@ -32,31 +32,31 @@ Each layer type serves a distinct function. The file name includes a descriptor 
 ### 1) Shape Layers
 Shape layers store polygon data representing different campus locations. Files using the `shape` suffix are:
 
-#### `buildings-shape-[REVISION DATE].geojson`
+#### `buildings-shape.geojson`
 Contains polygon data of all buildings on campus.
 
-#### `campus-outline-shape-[REVISION DATE].geojson`
+#### `campus-outline-shape.geojson`
 Defines the perimeter of the campus, acting as the base layer for all other layers.
 
-#### `pool-field-shape-[REVISION DATE].geojson`
+#### `pool-field-shape.geojson`
 Stores polygons representing the campus pool and outdoor sports field.
 
-#### `street-shape-[REVISION DATE].geojson`
+#### `street-shape.geojson`
 Represents the internal streets of the campus as polygon shapes.
 
 ### 2) Point Layers
 Point layers are used to attach information to specific coordinates. These layers differ from the standard naming convention due to their specialized use cases:
 
-#### `buildings-label-points-[REVISION DATE].geojson`
+#### `buildings-label-points.geojson`
 Contains points placed on top of buildings with labels indicating their respective block names. These labels should ideally be sourced from a database.
 
-#### `node-points-[REVISION DATE].csv`
+#### `node-points.csv`
 Stores navigation nodes as X,Y coordinates (Longitude, Latitude). The navigation system utilizes Graph Theory, where routes are defined by connecting nodes via edges.
 
 ### 3) Outline Layers
 Outline layers contain vector line data extracted from the campus blueprint. These layers store various details, such as crosswalks, parking spaces, and building structures. However, since all features are stored as vector lines, distinguishing between them can be challenging. Future improvements should involve breaking these layers into distinct `shape` layers.
 
-#### `blueprint-outline-[REVISION DATE].geojson`
+#### `blueprint-outline.geojson`
 Contains the full vectorized outline of the campus blueprint.
 
 ## Best Practices for Maintaining Layers
