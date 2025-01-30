@@ -32,7 +32,7 @@ Each layer type serves a distinct function. The file name includes a descriptor 
 ### 1) Shape Layers
 Shape layers store polygon data representing different campus locations. Files using the `shape` suffix are:
 
-#### `buildings-shape.geojson`
+#### `blocks-shape.geojson`
 Contains polygon data of all buildings on campus.
 
 #### `campus-outline-shape.geojson`
@@ -47,7 +47,7 @@ Represents the internal streets of the campus as polygon shapes.
 ### 2) Point Layers
 Point layers are used to attach information to specific coordinates. These layers differ from the standard naming convention due to their specialized use cases:
 
-#### `buildings-label-points.geojson`
+#### `blocks-label-points.geojson`
 Contains points placed on top of buildings with labels indicating their respective block names. These labels should ideally be sourced from a database.
 
 #### `node-points.csv`
